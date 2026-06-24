@@ -1,0 +1,15 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(git init:*)",
+      "Bash(git remote:*)",
+      "Bash(git add:*)",
+      "Bash(git commit:*)",
+      "Bash(git push:*)",
+      "Bash(atlas-run:*)",
+      "Bash(git status:*)"
+    ]
+  },
+  "availableModels": ["copilot-code-large", "copilot-flash"],
+  "defaultModel": "copilot-code-large"
+}

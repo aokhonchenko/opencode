@@ -1,0 +1,15 @@
+# Claude Code local config
+.claude/
+
+# Research / temp artifacts
+ai_temp/
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editors
+.vscode/
+.idea/
+*.swp
